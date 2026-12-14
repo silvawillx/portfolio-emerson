@@ -1,48 +1,35 @@
-Portfólio — Emerson William
-Portfólio pessoal desenvolvido como atividade do Programa Trilhas, com o objetivo de apresentar minha trajetória, meus projetos e meus certificados na área de desenvolvimento front-end.
-O projeto utiliza páginas estáticas e um layout simples, com estilos próprios para cada página.
-Tecnologias
-- HTML5 para a estrutura das páginas.
-- CSS3 para os estilos e a adaptação do layout a diferentes tamanhos de tela.
-- Git e GitHub para versionamento e compartilhamento do código.
-Páginas
-- Início: apresentação pessoal e links para as demais páginas e os certificados.
-- Sobre mim: breve apresentação da minha trajetória e dos meus objetivos profissionais.
-- Projetos: quatro cards com imagens ilustrativas e links para os repositórios.
-Projetos apresentados
-Projeto	Descrição	Repositório
-Hipócrates	Projeto em grupo desenvolvido no Senac para a área da saúde, com cadastros e agendamento de consultas.	Hipócrates
-Rocket Movie	Aplicação para cadastrar filmes, atribuir notas e registrar comentários.	Rocket Movie
-Pokédex	Interface para buscar Pokémon pelo nome ou número.	Pokédex
-GitFav	Aplicação para consultar e salvar perfis favoritos do GitHub.	GitFav
+# Portfólio · Emerson William
 
+Portfólio pessoal de **Emerson William**, desenvolvedor front-end em São Luís – MA.
 
-As capas dos cards foram geradas com inteligência artificial para representar os projetos. Elas não são capturas das aplicações.
-Estrutura principal
-Arquivo ou pasta	Função
-index.html	Página inicial.
-style.css	Estilos da página inicial.
-sobre.html	Página de apresentação pessoal.
-sobre.css	Estilos da página Sobre mim.
-projetos.html	Página com os cards de projetos.
-projetos.css	Estilos da página Projetos.
-assets/	Imagens e ícones utilizados nas páginas.
+**Acesse:** https://silvawillx.github.io/portfolio-emerson/
 
+## Seções
 
-Como abrir
-1. Baixe o projeto ou clone o repositório.
-2. Mantenha os arquivos HTML, CSS e a pasta assets na mesma pasta do projeto.
-3. Abra o arquivo index.html no navegador.
-Não é necessário instalar dependências ou executar um processo de build. Se preferir, abra a pasta no Visual Studio Code e utilize a extensão Live Server.
-Como personalizar
-- Edite a apresentação em sobre.html.
-- Atualize os cards e os links em projetos.html.
-- Coloque suas imagens na pasta assets e ajuste os caminhos no HTML ou CSS.
-- No botão de certificados em index.html, substitua o valor provisório driver no atributo href pelo link público da sua pasta de certificados no Google Drive.
-Referência de layout
-O layout foi baseado na referência disponibilizada para a atividade:
-Portfólio Front-end no Figma
-Autor
-Emerson William — Desenvolvedor Front-end no Programa Trilhas.
-- GitHub
-- LinkedIn
+- **Início:** apresentação, link para o currículo em PDF e redes.
+- **Sobre:** trajetória, formação e disponibilidade.
+- **Projetos:** AgioPay, Meu Financeiro, Hipócrates e Rocket Movie em destaque, além de projetos menores.
+- **Competências:** front-end, back-end e dados, ferramentas e habilidades de comunicação.
+- **Formação e cursos:** linha do tempo de cursos e certificações.
+- **Contato:** e-mail e LinkedIn.
+
+## Tecnologias
+
+- HTML5 semântico e CSS3, sem frameworks.
+- JavaScript puro para o menu no celular, a animação de entrada das seções e o destaque do item do menu.
+- Layout responsivo, foco visível no teclado e respeito à preferência de "reduzir movimento".
+- Ícones [Tabler Icons](https://tabler.io/icons) e fontes Inter e JetBrains Mono (Google Fonts).
+
+## Estrutura
+
+| Arquivo | Função |
+|---|---|
+| `index.html` | Página única com todas as seções |
+| `style.css` | Estilos e versão para celular |
+| `script.js` | Menu, animações e item ativo |
+| `assets/` | Foto e capturas de tela dos projetos |
+| `curriculo-emerson-william.pdf` | Currículo para download |
+
+## Como abrir
+
+Clone o repositório e abra o `index.html` no navegador. Não precisa instalar nada.
