@@ -1,332 +1,37 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="no-js">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emerson William · Desenvolvedor Front-end</title>
-  <meta name="description" content="Portfólio de Emerson William, desenvolvedor front-end em São Luís – MA. Aplicações em React com Supabase, Node.js e integração de APIs." />
-  <meta property="og:title" content="Emerson William · Desenvolvedor Front-end" />
-  <meta property="og:description" content="Aplicações web em React, com banco de dados, autenticação e deploy." />
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/98836080?v=4" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B1220'/><text x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%232DD4BF'>EW</text></svg>" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio / Front-end</title>
+    <meta name="description" content="Portfolio Front-end do Programa Trilhas." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <div class="container" aria-label="Perfil do portfólio">
+        <section class="profile" aria-label="Perfil">
+          <div class="avatar" aria-label="Foto do perfil"></div>
+          <p class="name">Emerson William</p>
+          <p class="role">Desenvolvedor Front-end no Programa Trilhas</p>
+        </section>
 
-  <header class="nav" id="topo">
-    <div class="container nav__inner">
-      <a href="#inicio" class="logo" aria-label="Início">&lt;emerson /&gt;</a>
-      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <path class="l1" d="M4 7h16" /><path class="l2" d="M4 12h16" /><path class="l3" d="M4 17h16" />
-        </svg>
-      </button>
-      <nav id="menu" class="nav__menu" aria-label="Seções">
-        <a href="#sobre"><span>01.</span> Sobre</a>
-        <a href="#projetos"><span>02.</span> Projetos</a>
-        <a href="#competencias"><span>03.</span> Competências</a>
-        <a href="#cursos"><span>04.</span> Cursos</a>
-        <a href="#contato"><span>05.</span> Contato</a>
-        <a href="curriculo-emerson-william.pdf" class="btn btn--ghost btn--sm" target="_blank" rel="noopener">Currículo</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="conteudo">
-    <!-- Início -->
-    <section class="hero container" id="inicio">
-      <div class="hero__text">
-        <p class="mono accent">Olá, meu nome é</p>
-        <h1>Emerson William.</h1>
-        <h2 class="hero__sub">Construo aplicações web que resolvem problemas do dia a dia.</h2>
-        <p class="hero__lead">
-          Sou desenvolvedor front-end em São Luís – MA. Trabalho com <strong>React</strong> e
-          levo os projetos até o fim: banco de dados, login e deploy. Hoje estou buscando
-          minha primeira vaga na área, como <strong>estágio ou júnior</strong>.
-        </p>
-        <div class="hero__cta">
-          <a href="#projetos" class="btn btn--primary">Ver projetos <i class="ti ti-arrow-down" aria-hidden="true"></i></a>
-          <a href="curriculo-emerson-william.pdf" class="btn btn--ghost" target="_blank" rel="noopener"><i class="ti ti-file-download" aria-hidden="true"></i> Baixar currículo</a>
+        <div class="links" aria-label="Links do perfil">
+          <a class="button" href="sobre.html">Sobre mim</a>
+          <a class="button" href="projetos.html">Veja meus projetos</a>
+          <a class="button" href="https://drive.google.com/drive/folders/1GCfZ3zgdpAVdmcYQQy1luDdImX74eBKr?usp=drive_link">Acesse os meus certificados</a>
         </div>
-        <ul class="social" aria-label="Redes">
-          <li><a href="https://github.com/silvawillx" target="_blank" rel="noopener" aria-label="GitHub"><i class="ti ti-brand-github" aria-hidden="true"></i></a></li>
-          <li><a href="https://www.linkedin.com/in/silvawillx/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ti ti-brand-linkedin" aria-hidden="true"></i></a></li>
-          <li><a href="mailto:emersonwillian2020@gmail.com" aria-label="E-mail"><i class="ti ti-mail" aria-hidden="true"></i></a></li>
-        </ul>
+
+        <div class="social-links" aria-label="Redes sociais">
+          <a class="social-link github" href="https://github.com/silvawillx" aria-label="GitHub">
+            <img src="assets/GitHub.svg" alt="GitHub" width="24" height="24" />
+          </a>
+          <a class="social-link linkedin" href="https://www.linkedin.com/in/silvawillx/?isSelfProfile=true" aria-label="LinkedIn">
+            <img src="assets/LinkedIn.svg" alt="LinkedIn" width="24" height="24" />
+          </a>
+        </div>
+        <p class="credit">Feito por Emerson William</p>
       </div>
-      <div class="hero__photo">
-        <img src="assets/avatar.webp" alt="Foto de Emerson William" width="300" height="300" />
-      </div>
-    </section>
-
-    <!-- Sobre -->
-    <section class="section container reveal" id="sobre">
-      <h2 class="section__title"><span class="mono accent">01.</span> Sobre mim</h2>
-      <div class="about">
-        <div class="about__text">
-          <p>
-            Comecei a programar nos cursos da <strong>Rocketseat</strong> e no curso de
-            <strong>Programador de Sistemas do Senac MA</strong>. Lá, em equipe, desenvolvemos um
-            assistente virtual com IA que orienta primeiros socorros. Desde então, aprendo
-            construindo: cada projeto do meu GitHub resolve um problema real, como controlar
-            empréstimos, organizar finanças ou agendar atendimentos.
-          </p>
-          <p>
-            Também trabalho como <strong>editor de vídeo e copywriter</strong>, criando conteúdo para
-            campanhas digitais com apoio de IA generativa. Essa experiência me ensinou a pensar
-            em quem vai usar o produto: textos claros, telas fáceis e foco no resultado.
-          </p>
-          <p>
-            Desde fevereiro de 2026 curso <strong>Análise e Desenvolvimento de Sistemas</strong>
-            no SENAC e quero crescer num time de tecnologia.
-          </p>
-        </div>
-        <ul class="facts">
-          <li><i class="ti ti-map-pin" aria-hidden="true"></i><span><strong>São Luís – MA</strong><br />Presencial, híbrido ou remoto</span></li>
-          <li><i class="ti ti-school" aria-hidden="true"></i><span><strong>ADS · SENAC</strong><br />Graduação em andamento</span></li>
-          <li><i class="ti ti-code" aria-hidden="true"></i><span><strong>54 repositórios</strong><br />no GitHub desde 2022</span></li>
-          <li><i class="ti ti-briefcase" aria-hidden="true"></i><span><strong>Aberto a vagas</strong><br />Estágio ou júnior</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Projetos -->
-    <section class="section container reveal" id="projetos">
-      <h2 class="section__title"><span class="mono accent">02.</span> Projetos em destaque</h2>
-
-      <article class="project">
-        <a class="project__img" href="https://agiopay-app.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <img src="assets/agiopay.webp" alt="" loading="lazy" width="960" height="600" />
-        </a>
-        <div class="project__body">
-          <p class="mono accent project__kicker">Projeto principal</p>
-          <h3>AgioPay</h3>
-          <div class="project__desc">
-            <p>
-              Livro-caixa para quem empresta dinheiro: cadastro de clientes, empréstimos, parcelas
-              com juros e atrasos calculados sozinhos. Cada usuário só vê os próprios dados,
-              graças à segurança por linha (RLS) no banco. Tem gráficos, notificações
-              push e recuperação de senha por e-mail.
-            </p>
-          </div>
-          <ul class="tags"><li>React</li><li>Vite</li><li>Tailwind</li><li>Supabase</li><li>PostgreSQL</li><li>Recharts</li></ul>
-          <div class="project__links">
-            <a href="https://agiopay-app.vercel.app" target="_blank" rel="noopener"><i class="ti ti-external-link" aria-hidden="true"></i> Ver online</a>
-            <a href="https://github.com/silvawillx/agiopay-app" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> Código</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project project--alt">
-        <a class="project__img cover cover--finance" href="https://meu-financeiro-xi-six.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <div class="cover__inner">
-            <i class="ti ti-wallet" aria-hidden="true"></i>
-            <span>Meu Financeiro</span>
-            <small>PWA · finanças pessoais</small>
-          </div>
-        </a>
-        <div class="project__body">
-          <p class="mono accent project__kicker">App instalável</p>
-          <h3>Meu Financeiro</h3>
-          <div class="project__desc">
-            <p>
-              App de finanças pessoais que pode ser instalado no celular. Controla contas,
-              cartões, parcelas e metas, e mostra quanto ainda dá para gastar no mês. Tem
-              simulador de compras, projeção de 6 meses e importação de extratos CSV e OFX.
-              A lógica é coberta por testes automatizados.
-            </p>
-          </div>
-          <ul class="tags"><li>React</li><li>PWA</li><li>Supabase</li><li>Vitest</li><li>ESLint</li></ul>
-          <div class="project__links">
-            <a href="https://meu-financeiro-xi-six.vercel.app" target="_blank" rel="noopener"><i class="ti ti-external-link" aria-hidden="true"></i> Ver online</a>
-            <a href="https://github.com/silvawillx/meu-financeiro" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> Código</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project">
-        <a class="project__img cover cover--health" href="https://github.com/silvawillx/hipocrates-react" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <div class="cover__inner">
-            <i class="ti ti-stethoscope" aria-hidden="true"></i>
-            <span>Hipócrates</span>
-            <small>Agendamento · saúde</small>
-          </div>
-        </a>
-        <div class="project__body">
-          <p class="mono accent project__kicker">Full stack · em equipe</p>
-          <h3>Hipócrates</h3>
-          <div class="project__desc">
-            <p>
-              Portal de agendamento e atendimento para a área da saúde, criado em equipe no
-              Senac. Une as reservas online e as da recepção, com três perfis de acesso e
-              uma API própria em Node.js, com senhas criptografadas, validação de dados e
-              proteção contra abuso.
-            </p>
-          </div>
-          <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>SQLite / MySQL</li><li>Zod</li></ul>
-          <div class="project__links">
-            <a href="https://github.com/silvawillx/hipocrates-react" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> Código</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="project project--alt">
-        <a class="project__img" href="https://main--avaliefilme.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-          <img src="assets/rocket-movie.webp" alt="" loading="lazy" width="960" height="600" />
-        </a>
-        <div class="project__body">
-          <p class="mono accent project__kicker">Front-end + API</p>
-          <h3>Rocket Movie</h3>
-          <div class="project__desc">
-            <p>
-              Aplicação para registrar filmes, dar notas e escrever comentários, com tags
-              para facilitar a busca. Fiz o front-end em React e a API REST em Node.js,
-              com login por JWT, upload de foto de perfil e senhas criptografadas.
-            </p>
-          </div>
-          <ul class="tags"><li>React</li><li>Styled Components</li><li>Node.js</li><li>Knex</li><li>JWT</li></ul>
-          <div class="project__links">
-            <a href="https://main--avaliefilme.netlify.app/" target="_blank" rel="noopener"><i class="ti ti-external-link" aria-hidden="true"></i> Ver online</a>
-            <a href="https://github.com/silvawillx/Rocket-movie" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i> Front-end</a>
-            <a href="https://github.com/silvawillx/rocket-movie-be" target="_blank" rel="noopener"><i class="ti ti-server" aria-hidden="true"></i> Back-end</a>
-          </div>
-        </div>
-      </article>
-
-      <h3 class="subhead">Outros projetos</h3>
-      <ul class="mini-grid">
-        <li class="mini">
-          <div class="mini__top"><i class="ti ti-folder" aria-hidden="true"></i>
-            <a href="https://github.com/silvawillx/git-Fav" target="_blank" rel="noopener" aria-label="Código do GitFav"><i class="ti ti-brand-github" aria-hidden="true"></i></a></div>
-          <h4>GitFav</h4>
-          <p>Salva perfis favoritos do GitHub usando a API oficial e guarda a lista no navegador.</p>
-          <ul class="tags tags--sm"><li>JavaScript</li><li>API REST</li><li>LocalStorage</li></ul>
-        </li>
-        <li class="mini">
-          <div class="mini__top"><i class="ti ti-cloud" aria-hidden="true"></i>
-            <span>
-              <a href="https://silvawillx.github.io/Clima-site/" target="_blank" rel="noopener" aria-label="Ver Clima online"><i class="ti ti-external-link" aria-hidden="true"></i></a>
-              <a href="https://github.com/silvawillx/Clima-site" target="_blank" rel="noopener" aria-label="Código do Clima"><i class="ti ti-brand-github" aria-hidden="true"></i></a>
-            </span></div>
-          <h4>Clima</h4>
-          <p>Previsão do tempo de qualquer cidade do mundo, consumindo a API OpenWeather.</p>
-          <ul class="tags tags--sm"><li>JavaScript</li><li>OpenWeather</li></ul>
-        </li>
-        <li class="mini">
-          <div class="mini__top"><i class="ti ti-clock" aria-hidden="true"></i>
-            <span>
-              <a href="https://silvawillx.github.io/Focus-TImer-Dark/" target="_blank" rel="noopener" aria-label="Ver Focus Timer online"><i class="ti ti-external-link" aria-hidden="true"></i></a>
-              <a href="https://github.com/silvawillx/Focus-TImer-Dark" target="_blank" rel="noopener" aria-label="Código do Focus Timer"><i class="ti ti-brand-github" aria-hidden="true"></i></a>
-            </span></div>
-          <h4>Focus Timer</h4>
-          <p>Timer Pomodoro com sons ambiente, tema claro e escuro e layout responsivo.</p>
-          <ul class="tags tags--sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-        </li>
-        <li class="mini">
-          <div class="mini__top"><i class="ti ti-first-aid-kit" aria-hidden="true"></i></div>
-          <h4>Assistente de primeiros socorros</h4>
-          <p>Projeto integrador no Senac: chat com IA que orienta primeiros socorros em tempo real.</p>
-          <ul class="tags tags--sm"><li>Node.js</li><li>Socket.io</li><li>OpenAI</li></ul>
-        </li>
-      </ul>
-      <p class="more"><a href="https://github.com/silvawillx?tab=repositories" target="_blank" rel="noopener" class="btn btn--ghost">Ver todos no GitHub <i class="ti ti-arrow-right" aria-hidden="true"></i></a></p>
-    </section>
-
-    <!-- Competências -->
-    <section class="section container reveal" id="competencias">
-      <h2 class="section__title"><span class="mono accent">03.</span> Competências</h2>
-      <div class="skills">
-        <div class="skill-card">
-          <h3><i class="ti ti-layout" aria-hidden="true"></i> Front-end</h3>
-          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Styled Components</li><li>Responsividade</li><li>PWA</li></ul>
-        </div>
-        <div class="skill-card">
-          <h3><i class="ti ti-database" aria-hidden="true"></i> Back-end e dados</h3>
-          <ul class="tags"><li>Node.js</li><li>Express</li><li>APIs REST</li><li>Supabase</li><li>PostgreSQL</li><li>SQLite</li><li>Autenticação JWT</li><li>Firebase</li></ul>
-        </div>
-        <div class="skill-card">
-          <h3><i class="ti ti-tool" aria-hidden="true"></i> Ferramentas</h3>
-          <ul class="tags"><li>Git e GitHub</li><li>VS Code</li><li>Vercel</li><li>Netlify</li><li>Vitest</li><li>ESLint</li><li>IA no desenvolvimento</li></ul>
-        </div>
-        <div class="skill-card">
-          <h3><i class="ti ti-bulb" aria-hidden="true"></i> Além do código</h3>
-          <ul class="tags"><li>Copywriting</li><li>Edição de vídeo</li><li>IA generativa</li><li>Atendimento ao cliente</li><li>Trabalho em equipe</li><li>Espanhol intermediário</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cursos -->
-    <section class="section container reveal" id="cursos">
-      <h2 class="section__title"><span class="mono accent">04.</span> Formação e cursos</h2>
-      <ol class="timeline">
-        <li>
-          <span class="timeline__date mono">2026 – atual</span>
-          <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
-          <p>SENAC · EAD</p>
-        </li>
-        <li>
-          <span class="timeline__date mono">2026</span>
-          <h3>Bootcamp Santander 2026 · AI React Front-end</h3>
-          <p>DIO e Santander Academy</p>
-        </li>
-        <li>
-          <span class="timeline__date mono">2026</span>
-          <h3>Fundamentos da IA Moderna: ML, LLMs, IA Generativa e Agentes</h3>
-          <p>DIO · também: Potencializando seus estudos e carreira com IA</p>
-        </li>
-        <li>
-          <span class="timeline__date mono">2026</span>
-          <h3>Espanhol Intermediário I · 60h</h3>
-          <p>SEDUC-MA · Maranhão Profissionalizado</p>
-        </li>
-        <li>
-          <span class="timeline__date mono">2025</span>
-          <h3>JavaScript Essentials 1 · 40h</h3>
-          <p>Cisco Networking Academy, pelo SENAC MA</p>
-        </li>
-        <li>
-          <span class="timeline__date mono">2025</span>
-          <h3>Jornada Tech · Programa Desenvolve</h3>
-          <p>Grupo Boticário e Koru · tecnologia, dados e IA</p>
-        </li>
-        <li>
-          <span class="timeline__date mono">2023</span>
-          <h3>Programador de Sistemas</h3>
-          <p>Senac Maranhão · projeto integrador com IA</p>
-        </li>
-        <li>
-          <span class="timeline__date mono">2022 – 2024</span>
-          <h3>Formação Explorer: Front-end, Back-end e Integração</h3>
-          <p>Rocketseat · HTML e CSS, JavaScript, Git e GitHub, Node.js e SQL</p>
-        </li>
-      </ol>
-    </section>
-
-    <!-- Contato -->
-    <section class="section container reveal contact" id="contato">
-      <p class="mono accent">05. E agora?</p>
-      <h2>Vamos conversar</h2>
-      <p>
-        Estou aberto a vagas de estágio e júnior em desenvolvimento web, e também a projetos
-        freelance. Me mande um e-mail ou me chame no LinkedIn.
-      </p>
-      <div class="hero__cta contact__cta">
-        <a href="mailto:emersonwillian2020@gmail.com" class="btn btn--primary"><i class="ti ti-mail" aria-hidden="true"></i> Enviar e-mail</a>
-        <a href="https://www.linkedin.com/in/silvawillx/" class="btn btn--ghost" target="_blank" rel="noopener"><i class="ti ti-brand-linkedin" aria-hidden="true"></i> LinkedIn</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <p class="mono">Feito por Emerson William · <span id="ano">2026</span></p>
-    <a href="#topo" class="mono">voltar ao topo <i class="ti ti-arrow-up" aria-hidden="true"></i></a>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    </main>
+  </body>
 </html>
